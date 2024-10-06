@@ -18,6 +18,7 @@ It also automatically imports faction and quest information, meaning you don't n
 
 
 [[Getting Started]]
+
 [[FAQ & Common Issues]]
 
 
