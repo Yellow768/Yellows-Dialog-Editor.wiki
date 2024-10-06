@@ -10,7 +10,7 @@ The information panel can be revealed/hidden by clicking the center-left arrow b
 ## General
 
 
-The top displays the dialogs title, along with the index of the [[Dialog Editor#Dialog Node|dialog node.]]
+The top displays the dialogs title, along with the index of the [[dialog node|Dialog Editor#Dialog Node]].
 
 
 The text box is the actual text content of the dialog. Editing the text here will also update the node in the tree view.
