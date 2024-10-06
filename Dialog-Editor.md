@@ -1,7 +1,7 @@
 
 The Dialog Editor is where all dialogs and responses are created, through the use of nodes.
 
-It displays the dialog tree for the currently selected [[Categories|category]]
+It displays the dialog tree for the currently selected [[category|Categories]]
 
 ![Dialog Editor](https://github.com/user-attachments/assets/928f2806-21fa-4db4-9493-f7c37fa14a88)
 
