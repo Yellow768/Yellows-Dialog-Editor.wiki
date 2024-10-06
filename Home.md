@@ -22,6 +22,7 @@ It also automatically imports faction and quest information, meaning you don't n
 [[FAQ & Common Issues]]
 
 
-(https://github.com/user-attachments/assets/b7dd4b52-3fb5-4004-96ac-04b0b2b25669)
+
+![Example Tree](https://github.com/user-attachments/assets/fac810b2-1c83-4a04-915c-1a09a9e36473)
 
 
