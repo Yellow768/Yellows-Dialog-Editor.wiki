@@ -52,7 +52,8 @@ If the Response Option Node is set to Dialog, you can create and connect a new D
 
 You can also drag the blue dot to connect the line to another dialog.
 
-![[Dragging Connection.png]]
+![Dragging Connection](https://github.com/user-attachments/assets/78638f5d-40f1-4c7c-b675-e981b51a2e29)
+
 
 The ID spin value is the ID of the dialog it's connected to. Changing this value will also change what dialog the response is connected to. This can be used to connect to dialogs that are outside of the current category.
 
