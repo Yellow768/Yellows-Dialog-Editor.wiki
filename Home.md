@@ -18,7 +18,7 @@ It also automatically imports faction and quest information, meaning you don't n
 
 
 [[Getting Started]]
-[[F.A.Q  & Common Issues]]
+[[FAQ & Common Issues]]
 
 
 (https://github.com/user-attachments/assets/b7dd4b52-3fb5-4004-96ac-04b0b2b25669)
