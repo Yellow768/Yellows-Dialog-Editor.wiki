@@ -18,7 +18,7 @@ Dialog Nodes contain all the configuration options that dialogs have, and have t
 
 Selecting a dialog will display its settings in the [[Information Panel]].
 
-The plus button adds a [[#Response Node]] to the editor, connected to the dialog.
+The plus button adds a Response Node to the editor, connected to the dialog.
 
 
 ## Response Node
@@ -27,7 +27,7 @@ The plus button adds a [[#Response Node]] to the editor, connected to the dialog
 
 Response Options are the choices the player has on a dialog
 
-Response Nodes are created by clicking the plus button on a [[#Dialog Node]], or with the shortcut Control + R while selecting a dialog node.
+Response Nodes are created by clicking the plus button on a Dialog Node, or with the shortcut Control + R while selecting a dialog node.
 
 Response Nodes are tethered to their parent dialog, and can only be tethered to one parent dialog.
 
