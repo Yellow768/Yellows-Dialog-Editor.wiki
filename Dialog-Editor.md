@@ -91,7 +91,7 @@ The Node is intended to group nodes together, so that you may keep track of how 
 
 
 
-## Navigation Tools
+## Navigation Tips
 
 
 There are number of short cuts and features of the editor to help with navigation.
