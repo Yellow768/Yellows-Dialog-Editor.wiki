@@ -10,7 +10,7 @@ Works for versions 1.7.2 - 1.20.1
 
 The in-game GUI displays dialogs in a list format. Users need to manually open subguis for each dialog, check it's responses, see which dialog they lead to, exit out and find the connected dialog in the list, and repeat the process. It is often tedious, and difficult to keep a mental model of the dialog tree in your head.
 
-YDE displays dialogs in a tree format, with all dialogs and responses visible at once. All text is available to be edited at any time, and you can even automatically create and connect new dialogs directly from responses.
+YDE displays dialogs and responses as graph of nodes connected to each other, with all dialogs and responses visible at once. All text is available to be edited at any time, and you can even automatically create and connect new dialogs directly from responses.
 
 It also automatically imports faction and quest information, meaning you don't need to memorize quest and faction IDs when making changes.
 
