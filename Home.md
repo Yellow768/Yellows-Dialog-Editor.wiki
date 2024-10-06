@@ -14,7 +14,7 @@ YDE displays dialogs in a tree format, with all dialogs and responses visible at
 
 It also automatically imports faction and quest information, meaning you don't need to memorize quest and faction IDs when making changes.
 
-[[Downloads|Download Here]]
+[[Download Here|https://github.com/Yellow768/Yellows-Dialog-Editor/releases]]
 
 
 [[Getting Started]]
