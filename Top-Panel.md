@@ -1,5 +1,5 @@
 
-The top panel contains various functions for the current [[Categories|dialog category]], and the editor.
+The top panel contains various functions for the current [[dialog category|Categories]], and the editor.
 
 ![Top Panel](https://github.com/user-attachments/assets/4b9c7ac2-6dbf-4a7f-ab3f-d320768df149)
 
