@@ -98,7 +98,7 @@ This decides what is considered the root dialog for the rest of the tree. This w
 
 If it finds another dialog that has no connection to the root dialog, it will start a new tree and place it below the first one, and it will continue this process until every dialog is imported.
 
-Unfortunately, the editor is limited in it's ability to organize the tree, and so you will likely have to spend some time rearranging your tree to be readable. Click [[here]|Dialog Editor#Navigation Tools] for some node movement tips.
+Unfortunately, the editor is limited in it's ability to organize the tree, and so you will likely have to spend some time rearranging your tree to be readable. Click [[here|Dialog Editor#Navigation Tips]] for some node movement tips.
 
 ![Imported Tree](https://github.com/user-attachments/assets/ed6908b9-e269-4604-af0f-d4ec6410c770)
 
